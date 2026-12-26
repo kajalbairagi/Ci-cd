@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pathnex EKS | Multi-stage GitHub Actions lab
 
 Follow an API from a Python test to a running Kubernetes service. Open **Actions → Deploy the EKS lab** and select a job to see its commands. Expand each Terraform component to inspect its plan, approval and result.
@@ -82,3 +83,7 @@ Run **Destroy the EKS lab** on main and type `pathnex-eks-stages`. Approve clean
 ## Local checks
 
 Run `bash ci/check.sh` with Python 3, Helm, jq and Terraform installed. Run `actionlint` from the repo root to validate the workflows. Terraform initialization for these checks disables the backend.
+=======
+# Ci-cd
+Cicd github actions
+>>>>>>> 851080ad45884e432e1167b5cbeb3572203d39b9
